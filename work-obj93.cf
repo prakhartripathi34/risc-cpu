@@ -1,0 +1,22 @@
+v 4
+file . "cpu.vhd" "9908b42a1048aa810b452818be55e3ea4ed08e33" "20250907092134.418":
+  entity cpu at 1( 0) + 0 on 23;
+  architecture behavioral of cpu at 18( 432) + 0 on 24;
+file . "ram.vhd" "640c59419b9b245931048fd14eee59e542a84df8" "20250907092134.334":
+  entity ram at 1( 0) + 0 on 19;
+  architecture behavioral of ram at 23( 679) + 0 on 20;
+file . "decoder.vhd" "edb1710c5b53885f1dcbe562a21754db6fc4e6cc" "20250907092134.246":
+  entity decoder at 1( 0) + 0 on 15;
+  architecture behavioral of decoder at 25( 889) + 0 on 16;
+file . "alu.vhd" "39c2b7cf28d22e4263cc4650bb60e134a603d03b" "20250907092134.184":
+  entity alu at 1( 0) + 0 on 11;
+  architecture behavioral of alu at 28( 977) + 0 on 12;
+file . "controlunit.vhd" "8de46b34c1071bcbd4c61525800828ec986e6110" "20250907092134.216":
+  entity controlunit at 1( 0) + 0 on 13;
+  architecture behavioral of controlunit at 20( 562) + 0 on 14;
+file . "pcunit.vhd" "c04ccca6e04aafc0a4d2c48071e7c31dc4fb987e" "20250907092134.281":
+  entity pcunit at 1( 0) + 0 on 17;
+  architecture behavioral of pcunit at 20( 565) + 0 on 18;
+file . "registerfile.vhd" "c93a0c78fb58f99b90e512d026727dcc2a69dfef" "20250907092134.378":
+  entity registerfile at 1( 0) + 0 on 21;
+  architecture behavioral of registerfile at 25( 843) + 0 on 22;
